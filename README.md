@@ -214,6 +214,5 @@ Allow users to repeatedly enter queries without restarting the program:
 └── README.md        # This file
 ```
 
-## License
-
-This project was created as part of a take-home challenge for Applied AI Engineer position.
+### Time Taken:
+Approximately 1.5 hours total, including initial implementation, testing, score optimization, and documentation.
