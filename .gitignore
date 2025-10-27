@@ -1,0 +1,6 @@
+printf "%s\n" \
+".DS_Store" \
+"bin/" \
+"*.exe" \
+"*.test" \
+"*.out" \
